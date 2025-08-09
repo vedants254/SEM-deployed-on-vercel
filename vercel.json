@@ -1,0 +1,12 @@
+{
+  "builds": [
+    {
+      "src": "api/index.py",
+      "use": "@vercel/python"
+    },
+    {
+      "src": "api/run-scraper.js",
+      "use": "@vercel/node"
+    }
+  ]
+}

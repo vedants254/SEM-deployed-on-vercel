@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keyword Research Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Keyword Research Automation</h1>
+        
+        <div class="upload-section">
+            <label for="config-upload">1. Upload your config.yaml file</label>
+            <input type="file" id="config-upload" accept=".yaml, .yml">
+        </div>
+
+        <div class="controls">
+            <button id="run-scraper-btn" disabled>2. Run Scraper</button>
+            <button id="run-processing-btn" disabled>3. Process Keywords</button>
+            <button id="run-pmax-btn" disabled>4. Generate PMax Themes</button>
+            <button id="run-shopping-btn" disabled>5. Calculate Shopping Bids</button>
+        </div>
+
+        <div id="status"></div>
+        
+        <div id="output-container">
+            <h2>Results</h2>
+            <div id="results-area"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
